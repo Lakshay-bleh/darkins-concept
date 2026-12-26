@@ -12,7 +12,7 @@ $('#all').innerHTML=DARK.map(([t,c],d)=>`<div style="--c:${c}"><h3>${t}</h3><ul>
 /* the shop's own words for one bar */
 function show(b){now=b
   const near=at(b.d).filter(x=>x!=b),far=b.f=='plain'?[]:BARS.filter(x=>x.f==b.f&&x.d!=b.d),tag=x=>IN[x.f]+(x.sf?', sugarfree':'')
-  card.style.setProperty('--foil',b.foil)
+  house.style.setProperty('--foil',b.foil)
   card.innerHTML=`<h2>${b.name.replace(/- /,' <i>')+(/- /.test(b.name)?'</i>':'')}</h2>
   ${b.notes?`<p class="notes">Notes of ${b.notes}</p>`:''}
   <a class="shop" href="${b.href}" target="_blank" rel="noopener">See it on darkins.in</a>

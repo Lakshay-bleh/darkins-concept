@@ -63,7 +63,7 @@ footer{background:var(--ink);color:#fff;padding:30px clamp(20px,3.4vw,64px) 40px
  h1{font-size:33px}.say p{font-size:16px;margin-top:4px;line-height:1.25}.by>p{margin-bottom:6px;font-size:15px}
  #tastes{gap:5px}#tastes [data-b]{font-size:14.5px;padding:0 9px 0 6px}#tastes img{width:32px;height:32px;margin:0 3px 0 -3px}
  #snd{right:8px;top:8px;padding:0 10px;font-size:14px}
- #card{top:auto;left:0;width:auto;max-height:65%;padding:22px 16px 6px;animation-name:rise}@keyframes rise{from{translate:0 100%}}
+ #card{top:auto;left:0;width:auto;max-height:65%;min-height:0;padding:22px 16px 6px;animation-name:rise}@keyframes rise{from{translate:0 100%}}
  #card::before{bottom:auto;right:0;width:auto;height:8px}
  #card h2{font-size:25px}#card h2 i{display:inline}.notes{font-size:18px;margin-top:6px}.shop{margin:12px 0;min-height:50px}
  .made,.tags{font-size:15px;line-height:1.3}.tags{margin-top:6px}.more{margin-top:12px}.more p{margin-bottom:6px;font-size:15px}.more [data-b]{font-size:14.5px;padding:0 9px 0 8px}.more div{gap:5px}.more img{width:32px;height:32px;margin:0 3px 0 -4px}.tags span{margin-right:7px}.tags span+span::before{margin-right:7px}
@@ -73,8 +73,9 @@ footer{background:var(--ink);color:#fff;padding:30px clamp(20px,3.4vw,64px) 40px
 
 /* plain version */
 html:not(.live) .house{background:#d3dade}
-html:not(.live) #pieces{pointer-events:auto;inset:7% 3.4% auto;height:46%;display:flex;gap:0;filter:drop-shadow(0 10px 8px #0003)}
+html:not(.live) #pieces{pointer-events:auto;inset:68px 3.4% auto;height:calc(100% - 330px);display:flex;gap:0;filter:drop-shadow(0 10px 8px #0003)}
 html:not(.live) #pieces button{position:static;flex:1;background:var(--c);color:#fff;font:400 clamp(24px,3.4vw,58px)/1 Gasoek;box-shadow:inset 0 0 0 3px #0002,inset 0 0 0 clamp(10px,1.3vw,20px) #ffffff12;text-shadow:0 2px 0 #0006}
-html:not(.live) #pic{position:absolute;left:0;top:0;width:calc(100% - clamp(390px,32vw,540px));height:100%;object-fit:contain;padding:3%}
-@media(orientation:portrait) and (max-width:900px){html:not(.live) #pieces{inset:10px 22% auto;height:calc(100% - 370px);flex-direction:column}html:not(.live) #pic{width:100%;height:38%}}
+html:not(.live) #pic{position:absolute;left:0;top:0;width:calc(100% - clamp(390px,32vw,540px));height:100%;object-fit:contain;background:var(--foil)}
+html:not(.live) [data-is=snapped] #pieces{display:none}
+@media(orientation:portrait) and (max-width:900px){html:not(.live) #pieces{inset:10px 22% auto;height:calc(100% - 370px);flex-direction:column}html:not(.live) #pic{width:100%;height:36%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

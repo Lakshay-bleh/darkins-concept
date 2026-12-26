@@ -45,7 +45,7 @@ function choc(j,U){const m=new T.MeshPhysicalMaterial({vertexColors:true,roughne
  if(vK>.3){vec3 q=vP*mix(9.,26.,brk);float a=n3(q),e=.35;vec3 d=vec3(n3(q+vec3(e,0,0)),n3(q+vec3(0,e,0)),n3(q+vec3(0,0,e)))-a;vec3 vY=normalize(cross(vZ,vX));float s=mix(mix(.12,.5*sin(uTime*3.)*.4+.3,uWet),1.5,brk);normal=normalize(normal-s*(d.x*vX+d.y*vY*brk+d.z*vZ));}`)
      .replace('#include <clearcoat_normal_fragment_begin>','vec3 clearcoatNormal=normal;')
      .replace('#include <lights_physical_fragment>',`#include <lights_physical_fragment>
- material.clearcoat*=(1.-brk)*(1.-.8*bck*(1.-uWet));material.specularF90*=1.-.6*bck*(1.-uWet);`)};m.userData=own;return m}
+ material.clearcoat*=(1.-brk)*(1.-.8*bck*(1.-uWet));float dull=bck*(1.-uWet);material.specularF90*=1.-.85*dull;material.specularColor*=1.-.85*dull;`)};m.userData=own;return m}
 /* crinkled foil: many small flat facets, baked once into a tile */
 function crinkle(R){const rt=new T.WebGLRenderTarget(1536,1536,{generateMipmaps:true,minFilter:T.LinearMipmapLinearFilter,wrapS:T.RepeatWrapping,wrapT:T.RepeatWrapping,depthBuffer:false});rt.texture.anisotropy=8
   const m=new T.ShaderMaterial({vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`varying vec2 u;vec2 h2(vec2 p){p=vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3)));return fract(sin(p)*43758.5453);}
