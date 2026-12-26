@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Snap a piece: unofficial Darkins concept by Lakshay Jain (not affiliated)</title>
+<meta name="description" content="Unofficial concept by Lakshay Jain, not affiliated with Darkins. Snap a piece off one long bar, light to dark, and find the Darkins bar it belongs to.">
+<meta name="theme-color" content="#ff5230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff5230'/%3E%3Cpath d='M4 8h10l2 5-2 5 1 6H4zM18 8h10v16H19l-2-6 2-5z' fill='%232b110a'/%3E%3C/svg%3E">
+<link rel="preload" href="./assets/gasoek-BfRIN-vg.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* 3D needs a graphics card and a visitor who likes motion; everyone else gets the plain version. ?3d forces it */
+try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/[?&]still/.test(location.search)){var g=document.createElement('canvas').getContext('webgl2',{failIfMajorPerformanceCaveat:!/[?&]3d/.test(location.search)});if(g){document.documentElement.classList.add('live');(g=g.getExtension('WEBGL_lose_context'))&&g.loseContext()}}}catch(e){}</script>
+  <script type="module" crossorigin src="./assets/index-D3DaLvCd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUeGb7_S.css">
+</head>
+<body>
+<p class="banner">Unofficial concept by Lakshay Jain. Not affiliated with Darkins.</p>
+<main>
+<section class="house" data-is="whole">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div id="pieces" role="group" aria-label="The bar, light to dark. Snap a piece."></div>
+  <img id="pic" alt="" hidden>
+  <button id="snd" type="button" aria-pressed="true">Sound on</button>
+  <div class="band">
+    <div class="say"><h1>Snap a piece.</h1><p>Light at one end, dark at the other. Each piece is a real Darkins bar.</p></div>
+    <div class="by"><p id="or">Or start with what’s in it</p><div id="tastes" role="group" aria-labelledby="or"></div></div>
+  </div>
+  <article id="card" aria-live="polite" hidden></article>
+</section>
+<section class="all">
+  <h2>All eighteen bars</h2>
+  <div id="all"></div>
+</section>
+</main>
+<footer>
+  <p>Unofficial concept by Lakshay Jain, not affiliated with or endorsed by Darkins. Nothing is sold here and nothing you do is recorded. Bar names, notes and ingredients are as listed on darkins.in on 27 December 2026; check the shop’s page before you buy, above all for allergies. The chocolate, toppings and foil colours are my own drawings, so the real bars look different. The real shop is <a href="https://darkins.in/">darkins.in</a>.</p>
+  <p><a href="https://lakshay-jain.vercel.app">lakshay-jain.vercel.app</a></p>
+</footer>
+</body>
+</html>
